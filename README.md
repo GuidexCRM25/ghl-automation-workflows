@@ -45,14 +45,12 @@ classDef g fill:#0b1f3a,stroke:#FF7A59,color:#fff;
 ## 📸 Inside the build
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/23205d34-5fe8-44e2-8947-047c5630601e" width="49%" alt="Screenshot 1">
-<img src="https://github.com/user-attachments/assets/83b9fbb5-ae2a-4d3c-90df-bdefba68b5e7" width="49%" alt="Screenshot 2">
-<img src="https://github.com/user-attachments/assets/0aeafa02-ea82-4d68-a396-b1d5d64ff59c" width="49%" alt="Screenshot 3">
-<img src="https://github.com/user-attachments/assets/4e7b0913-e412-493c-b218-e8f45e039bf7" width="49%" alt="Screenshot 4">
-<img src="https://github.com/user-attachments/assets/5c188b4c-7beb-44d3-87ac-52c5d99b45bb" width="49%" alt="Screenshot 5">
-<img src="https://github.com/user-attachments/assets/acc72125-98e5-4fe0-a002-a71b3ed07660" width="49%" alt="Screenshot 6">
-<img src="https://github.com/user-attachments/assets/89092f38-aa2e-478d-a1b5-7ee8e18c3b98" width="49%" alt="Screenshot 7">
-<img src="https://github.com/user-attachments/assets/afb6b27c-26e7-470a-976d-f703cab60705" width="49%" alt="Screenshot 8">
+<img src="https://github.com/user-attachments/assets/0aeafa02-ea82-4d68-a396-b1d5d64ff59c" width="49%" alt="Workflow 1">
+<img src="https://github.com/user-attachments/assets/4e7b0913-e412-493c-b218-e8f45e039bf7" width="49%" alt="Workflow 2">
+<img src="https://github.com/user-attachments/assets/5c188b4c-7beb-44d3-87ac-52c5d99b45bb" width="49%" alt="Workflow 3">
+<img src="https://github.com/user-attachments/assets/acc72125-98e5-4fe0-a002-a71b3ed07660" width="49%" alt="Workflow 4">
+<img src="https://github.com/user-attachments/assets/89092f38-aa2e-478d-a1b5-7ee8e18c3b98" width="49%" alt="Workflow 5">
+<img src="https://github.com/user-attachments/assets/afb6b27c-26e7-470a-976d-f703cab60705" width="49%" alt="Workflow 6">
 </p>
 
 ## 🚀 Results
